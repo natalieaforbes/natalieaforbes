@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 90" width="840" height="90" role="img" aria-label="Game saved. Continue? Yes, message me on LinkedIn.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0E1A33"/>
+      <stop offset="1" stop-color="#3A2350"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'Courier New', Consolas, Menlo, monospace; font-weight: 700; }
+      .blink { animation: blink 1.1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+    </style>
+  </defs>
+  <rect x="4" y="4" width="832" height="82" rx="18" fill="url(#bg)" stroke="#C9A227" stroke-width="3"/>
+  <text x="36" y="53" class="mono" font-size="18" fill="#F3D46B">GAME SAVED ✓</text>
+  <text x="300" y="53" class="mono" font-size="18" fill="#FFFFFF">CONTINUE?</text>
+  <text x="420" y="53" class="mono" font-size="18" fill="#F7A8C4"><tspan class="blink">▶</tspan> YES, MESSAGE ME ON LINKEDIN</text>
+</svg>
