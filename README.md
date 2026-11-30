@@ -62,6 +62,7 @@ GRC work is mostly people work. You interview stakeholders, ask questions they'd
 ### Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-natalieaforbes-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/natalieaforbes/)
+[![TikTok](https://img.shields.io/badge/TikTok-missnatalieforbes-000000?style=flat&logo=tiktok&logoColor=white)](https://www.tiktok.com/@missnatalieforbes)
 [![Earn Your Worth](https://img.shields.io/badge/Earn_Your_Worth-earnyourworth.co-C9A227?style=flat)](https://earnyourworth.co)
 
 Open to conversations about GRC, security awareness, and junior or entry-level security roles. Message me on LinkedIn.
